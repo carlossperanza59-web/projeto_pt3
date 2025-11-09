@@ -1,0 +1,7 @@
+Nome: Ração Golden | Quantidade: 1000 | Preço: R$100.00
+Nome: Vacina V10 | Quantidade: 300 | Preço: R$50.00
+Nome: Ração Golden | Quantidade: 20 | Preço: R$50.00
+Nome: Vacina V10 | Quantidade: 30 | Preço: R$100.00
+Nome: Ração Golden | Quantidade: 30 | Preço: R$100.00
+Nome: Ração Golden | Quantidade: 50 | Preço: R$100.00
+Nome: Vacina V10 | Quantidade: 50 | Preço: R$50.00
